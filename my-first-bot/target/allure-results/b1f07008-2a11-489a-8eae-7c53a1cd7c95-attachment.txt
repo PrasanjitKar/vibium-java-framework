@@ -1,0 +1,3 @@
+Action: Navigated to Cart
+Action: Removed First Item from Cart
+Status: Item Removed Successfully

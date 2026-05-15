@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.tests.SauceDemoE2ETest" time="48.872" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/test-classes:/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/classes:/Users/prasanjitkar/.m2/repository/com/vibium/vibium/26.3.18/vibium-26.3.18.jar:/Users/prasanjitkar/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/prasanjitkar/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/prasanjitkar/.m2/repository/org/testng/testng/7.4.0/testng-7.4.0.jar:/Users/prasanjitkar/.m2/repository/com/beust/jcommander/1.78/jcommander-1.78.jar:/Users/prasanjitkar/.m2/repository/org/webjars/jquery/3.5.1/jquery-3.5.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-testng/2.20.1/allure-testng-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-java-commons/2.20.1/allure-java-commons-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-model/2.20.1/allure-model-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-test-filter/2.20.1/allure-test-filter-2.20.1.jar:/Users/prasanjitkar/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/prasanjitkar/.m2/repository/ch/qos/logback/logback-classic/1.4.11/logback-classic-1.4.11.jar:/Users/prasanjitkar/.m2/repository/ch/qos/logback/logback-core/1.4.11/logback-core-1.4.11.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-17.0.2.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/surefire/surefirebooter-20260515014722904_3.jar /Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/surefire 2026-05-15T01-47-22_721-jvmRun1 surefire-20260515014722904_1tmp surefire_0-20260515014722904_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="SauceDemoE2ETest"/>
+    <property name="surefire.test.class.path" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/test-classes:/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/classes:/Users/prasanjitkar/.m2/repository/com/vibium/vibium/26.3.18/vibium-26.3.18.jar:/Users/prasanjitkar/.m2/repository/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar:/Users/prasanjitkar/.m2/repository/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar:/Users/prasanjitkar/.m2/repository/org/testng/testng/7.4.0/testng-7.4.0.jar:/Users/prasanjitkar/.m2/repository/com/beust/jcommander/1.78/jcommander-1.78.jar:/Users/prasanjitkar/.m2/repository/org/webjars/jquery/3.5.1/jquery-3.5.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-testng/2.20.1/allure-testng-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-java-commons/2.20.1/allure-java-commons-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-model/2.20.1/allure-model-2.20.1.jar:/Users/prasanjitkar/.m2/repository/io/qameta/allure/allure-test-filter/2.20.1/allure-test-filter-2.20.1.jar:/Users/prasanjitkar/.m2/repository/org/slf4j/slf4j-api/2.0.11/slf4j-api-2.0.11.jar:/Users/prasanjitkar/.m2/repository/ch/qos/logback/logback-classic/1.4.11/logback-classic-1.4.11.jar:/Users/prasanjitkar/.m2/repository/ch/qos/logback/logback-core/1.4.11/logback-core-1.4.11.jar:"/>
+    <property name="allure.results.directory" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/prasanjitkar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-01-18"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-17.0.2.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot/target/surefire/surefirebooter-20260515014722904_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="17.0.2+8-LTS-86"/>
+    <property name="user.name" value="prasanjitkar"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.3.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/prasanjitkar/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/xr/rxbxqrcx6611pk9g0q08fj0c0000gp/T/"/>
+    <property name="java.version" value="17.0.2"/>
+    <property name="user.dir" value="/Users/prasanjitkar/Downloads/vibiumFramework/my-first-bot"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/prasanjitkar/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.2+8-LTS-86"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="completePurchaseFlow" classname="com.example.tests.SauceDemoE2ETest" time="42.434">
+    <system-out><![CDATA[2026-05-15 01:47:26.747 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:47:26.762 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:47:26.973 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:47:30.494 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:47:30.495 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:47:30.504 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:47:33.237 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:47:33.244 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:47:33.279 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:47:33.636 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+✓ Products sorted by price: Low to High
+2026-05-15 01:47:39.152 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:47:39.164 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:47:44.861 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:47:45.301 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:47:52.394 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:47:52.765 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:47:56.222 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:47:56.227 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:48:05.812 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:48:05.821 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:48:06.018 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:48:06.022 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:48:08.132 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:48:08.326 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:48:08.703 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:48:09.259 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+]]></system-out>
+  </testcase>
+</testsuite>

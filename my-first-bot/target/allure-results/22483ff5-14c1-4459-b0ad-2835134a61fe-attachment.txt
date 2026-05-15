@@ -1,0 +1,2 @@
+Action: Added All Available Items to Cart
+Status: All Items Added Successfully

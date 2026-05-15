@@ -1,0 +1,2 @@
+Checkout Summary Container Displayed: true
+Status: Checkout Overview Verified Successfully

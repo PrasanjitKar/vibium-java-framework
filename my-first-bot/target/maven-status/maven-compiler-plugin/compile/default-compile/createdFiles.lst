@@ -1,0 +1,11 @@
+com/example/framework/pages/LoginPage.class
+com/example/framework/base/BasePage.class
+com/example/framework/utils/DebugUtil.class
+com/example/framework/utils/ConfigReader.class
+com/example/framework/manager/PageManager.class
+com/example/framework/pages/CartPage.class
+com/example/framework/utils/LoggerUtil.class
+com/example/framework/pages/DashboardPage.class
+com/example/framework/driver/VibiumDriverManager.class
+com/example/framework/pages/CheckoutInfoPage.class
+com/example/framework/pages/CheckoutOverviewPage.class

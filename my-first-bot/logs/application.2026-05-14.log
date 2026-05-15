@@ -1,0 +1,44 @@
+2026-05-14 14:55:40.670 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-14 14:55:41.520 [main] INFO  com.example.tests.SauceDemoE2ETest - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-14 14:55:44.602 [main] INFO  com.example.tests.SauceDemoE2ETest - Logged in as standard_user
+2026-05-14 14:55:48.370 [main] INFO  com.example.tests.SauceDemoE2ETest - Dashboard verified
+2026-05-14 14:55:52.167 [main] INFO  com.example.tests.SauceDemoE2ETest - Products sorted low to high
+2026-05-14 14:56:08.912 [main] INFO  com.example.tests.SauceDemoE2ETest - All items added to cart
+2026-05-14 14:56:22.367 [main] INFO  com.example.tests.SauceDemoE2ETest - Navigated to cart and removed one item
+2026-05-14 14:56:28.158 [main] INFO  com.example.tests.SauceDemoE2ETest - Proceeded to checkout
+2026-05-14 14:56:37.405 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout information filled
+2026-05-14 14:56:38.411 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout overview verified
+2026-05-14 14:56:42.173 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout finished
+2026-05-14 14:56:44.315 [main] INFO  com.example.tests.SauceDemoE2ETest - Order completed and returned to dashboard
+2026-05-14 14:56:47.252 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-14 15:01:57.415 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-14 15:01:58.137 [main] INFO  com.example.tests.SauceDemoE2ETest - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-14 15:02:01.187 [main] INFO  com.example.tests.SauceDemoE2ETest - Logged in as standard_user
+2026-05-14 15:02:04.905 [main] INFO  com.example.tests.SauceDemoE2ETest - Dashboard verified
+2026-05-14 15:02:08.702 [main] INFO  com.example.tests.SauceDemoE2ETest - Products sorted low to high
+2026-05-14 15:02:25.350 [main] INFO  com.example.tests.SauceDemoE2ETest - All items added to cart
+2026-05-14 15:02:38.762 [main] INFO  com.example.tests.SauceDemoE2ETest - Navigated to cart and removed one item
+2026-05-14 15:02:46.589 [main] INFO  com.example.tests.SauceDemoE2ETest - Proceeded to checkout
+2026-05-14 15:02:55.895 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout information filled
+2026-05-14 15:02:58.730 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout overview verified
+2026-05-14 15:03:00.848 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout finished
+2026-05-14 15:03:02.865 [main] INFO  com.example.tests.SauceDemoE2ETest - Order completed and returned to dashboard
+2026-05-14 15:03:05.731 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-14 16:12:48.978 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-14 16:12:49.554 [main] INFO  com.example.tests.SauceDemoE2ETest - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-14 16:12:52.546 [main] INFO  com.example.tests.SauceDemoE2ETest - Logged in as standard_user
+2026-05-14 16:12:56.327 [main] INFO  com.example.tests.SauceDemoE2ETest - Dashboard verified
+2026-05-14 16:13:01.702 [main] INFO  com.example.tests.SauceDemoE2ETest - Products sorted low to high
+2026-05-14 16:13:18.427 [main] INFO  com.example.tests.SauceDemoE2ETest - All items added to cart
+2026-05-14 16:13:36.425 [main] INFO  com.example.tests.SauceDemoE2ETest - Navigated to cart and removed one item
+2026-05-14 16:13:46.004 [main] INFO  com.example.tests.SauceDemoE2ETest - Proceeded to checkout
+2026-05-14 16:13:56.010 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout information filled
+2026-05-14 16:13:59.349 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout overview verified
+2026-05-14 16:14:01.533 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout finished
+2026-05-14 16:14:03.602 [main] INFO  com.example.tests.SauceDemoE2ETest - Order completed and returned to dashboard
+2026-05-14 16:14:06.918 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-14 23:59:36.867 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-14 23:59:39.430 [main] INFO  com.example.tests.SauceDemoE2ETest - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-14 23:59:42.495 [main] INFO  com.example.tests.SauceDemoE2ETest - Logged in as standard_user
+2026-05-14 23:59:46.134 [main] INFO  com.example.tests.SauceDemoE2ETest - Dashboard verified
+2026-05-14 23:59:51.404 [main] INFO  com.example.tests.SauceDemoE2ETest - Products sorted low to high

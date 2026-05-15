@@ -1,0 +1,354 @@
+2026-05-15 00:00:08.752 [main] INFO  com.example.tests.SauceDemoE2ETest - All items added to cart
+2026-05-15 00:00:21.076 [main] INFO  com.example.tests.SauceDemoE2ETest - Navigated to cart and removed one item
+2026-05-15 00:00:26.331 [main] INFO  com.example.tests.SauceDemoE2ETest - Proceeded to checkout
+2026-05-15 00:00:37.932 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout information filled
+2026-05-15 00:00:39.195 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout overview verified
+2026-05-15 00:00:40.819 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout finished
+2026-05-15 00:00:42.675 [main] INFO  com.example.tests.SauceDemoE2ETest - Order completed and returned to dashboard
+2026-05-15 00:00:45.582 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:02:29.871 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:02:32.413 [main] INFO  com.example.tests.SauceDemoE2ETest - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-15 00:02:35.395 [main] INFO  com.example.tests.SauceDemoE2ETest - Logged in as standard_user
+2026-05-15 00:02:38.991 [main] INFO  com.example.tests.SauceDemoE2ETest - Dashboard verified
+2026-05-15 00:02:44.267 [main] INFO  com.example.tests.SauceDemoE2ETest - Products sorted low to high
+2026-05-15 00:03:00.564 [main] INFO  com.example.tests.SauceDemoE2ETest - All items added to cart
+2026-05-15 00:03:12.754 [main] INFO  com.example.tests.SauceDemoE2ETest - Navigated to cart and removed one item
+2026-05-15 00:03:18.027 [main] INFO  com.example.tests.SauceDemoE2ETest - Proceeded to checkout
+2026-05-15 00:03:27.811 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout information filled
+2026-05-15 00:03:29.096 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout overview verified
+2026-05-15 00:03:30.751 [main] INFO  com.example.tests.SauceDemoE2ETest - Checkout finished
+2026-05-15 00:03:32.590 [main] INFO  com.example.tests.SauceDemoE2ETest - Order completed and returned to dashboard
+2026-05-15 00:03:35.482 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:14:52.839 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:14:52.846 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:14:55.301 [main] INFO  com.example.steps.SauceDemoSteps - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-15 00:14:58.388 [main] INFO  com.example.steps.SauceDemoSteps - Logged in as standard_user
+2026-05-15 00:15:02.032 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified
+2026-05-15 00:15:07.659 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted low to high
+2026-05-15 00:15:23.949 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart
+2026-05-15 00:15:36.141 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item
+2026-05-15 00:15:41.196 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout
+2026-05-15 00:15:53.384 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled
+2026-05-15 00:15:54.672 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified
+2026-05-15 00:15:58.216 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished
+2026-05-15 00:16:00.034 [main] INFO  com.example.steps.SauceDemoSteps - Order completed and returned to dashboard
+2026-05-15 00:16:02.760 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:16:46.907 [main] INFO  c.e.framework.listeners.TestListener - TestNG suite started: Vibium Tests
+2026-05-15 00:16:48.627 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:16:48.633 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:16:48.710 [TestNG-test=Vibium Tests-1] INFO  c.e.framework.listeners.TestListener - Starting test: completePurchaseFlow
+2026-05-15 00:16:51.175 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Launched SauceDemo at https://www.saucedemo.com/
+2026-05-15 00:16:54.224 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Logged in as standard_user
+2026-05-15 00:16:57.893 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Dashboard verified
+2026-05-15 00:17:03.144 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Products sorted low to high
+2026-05-15 00:17:19.423 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - All items added to cart
+2026-05-15 00:17:31.118 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item
+2026-05-15 00:17:36.124 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout
+2026-05-15 00:17:46.434 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout information filled
+2026-05-15 00:17:47.700 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified
+2026-05-15 00:17:49.449 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout finished
+2026-05-15 00:17:51.267 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Order completed and returned to dashboard
+2026-05-15 00:17:51.688 [TestNG-test=Vibium Tests-1] INFO  c.e.framework.listeners.TestListener - Test passed: completePurchaseFlow
+2026-05-15 00:17:54.089 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:17:54.142 [main] INFO  c.e.framework.listeners.TestListener - TestNG suite finished: Vibium Tests
+2026-05-15 00:22:27.542 [main] INFO  c.e.framework.listeners.TestListener - TestNG suite started: Vibium Tests
+2026-05-15 00:22:29.602 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:22:29.612 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:22:29.694 [TestNG-test=Vibium Tests-1] INFO  c.e.framework.listeners.TestListener - Starting test: completePurchaseFlow
+2026-05-15 00:22:29.784 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:22:33.089 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:22:33.089 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:22:33.273 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:22:36.787 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:22:37.136 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:22:40.274 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:22:40.755 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:22:47.012 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:22:47.576 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:23:06.377 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:23:06.976 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:23:19.504 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:23:20.153 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:23:25.223 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:23:25.764 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:23:36.753 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:23:37.103 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:23:37.908 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:23:38.389 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:23:40.761 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:23:41.002 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:23:41.444 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:23:42.465 [TestNG-test=Vibium Tests-1] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:23:43.012 [TestNG-test=Vibium Tests-1] INFO  c.e.framework.listeners.TestListener - Test passed: completePurchaseFlow
+2026-05-15 00:23:45.462 [TestNG-test=Vibium Tests-1] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:23:45.536 [main] INFO  c.e.framework.listeners.TestListener - TestNG suite finished: Vibium Tests
+2026-05-15 00:24:07.629 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:24:07.635 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:24:07.812 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:24:11.190 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:24:11.191 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:24:11.386 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:24:14.893 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:24:15.268 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:24:18.311 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:24:18.796 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:24:24.557 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:24:25.148 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:24:41.673 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:24:42.234 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:24:53.827 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:24:54.467 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:24:59.568 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:25:00.100 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:25:12.617 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:25:12.981 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:25:13.764 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:25:14.128 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:25:18.256 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:25:18.497 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:25:18.918 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:25:19.942 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:25:22.933 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:33:28.854 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:33:28.886 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:33:29.045 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:33:32.485 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:33:32.486 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:33:32.662 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:33:36.168 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:33:36.508 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:33:39.562 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:33:40.045 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:33:45.729 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:33:46.341 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:34:02.569 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:34:03.132 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:34:14.086 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:34:14.732 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:34:19.729 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:34:20.256 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:34:32.444 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:34:32.812 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:34:33.597 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:34:33.964 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:34:37.710 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:34:37.958 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:34:38.373 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:34:39.367 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:34:42.102 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:43:50.592 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:43:50.605 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:43:50.764 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:43:54.355 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:43:54.356 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:43:54.545 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:43:58.059 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:43:58.415 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:44:01.527 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:44:02.012 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:44:07.721 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:44:08.326 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:44:25.894 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:44:26.478 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:44:38.271 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:44:38.929 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:44:43.935 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:44:44.480 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:44:57.200 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:44:57.569 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:44:58.362 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:44:58.732 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:45:03.287 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:45:03.531 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:45:03.954 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:45:04.954 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:45:07.627 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:49:23.964 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:49:23.975 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:49:24.133 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:49:27.686 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:49:27.687 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:49:27.697 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:49:30.385 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:49:30.392 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:49:30.425 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:49:30.770 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:49:36.176 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:49:36.625 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:49:48.993 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:49:49.568 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:49:58.313 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:49:58.870 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:50:03.094 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:50:03.759 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:50:14.267 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:50:14.624 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:50:15.427 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:50:15.790 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:50:19.401 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:50:19.648 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:50:20.067 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:50:21.006 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:50:24.007 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 00:54:00.871 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 00:54:00.901 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 00:54:01.053 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 00:54:04.554 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 00:54:04.555 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 00:54:04.564 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 00:54:07.223 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 00:54:07.230 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 00:54:07.261 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 00:54:07.601 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 00:54:13.024 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 00:54:13.029 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 00:54:18.667 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 00:54:19.110 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 00:54:26.073 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 00:54:26.433 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 00:54:29.896 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 00:54:29.903 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 00:54:39.433 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 00:54:39.441 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 00:54:39.561 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 00:54:39.564 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 00:54:41.695 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 00:54:41.885 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 00:54:42.249 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 00:54:42.787 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 00:54:45.451 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 01:08:31.894 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:08:31.925 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:08:32.088 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:08:35.528 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:08:35.529 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:08:35.543 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:08:38.233 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:08:38.239 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:08:38.269 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:08:38.619 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 01:08:44.025 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:08:44.033 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:08:49.690 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:08:50.131 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:08:57.140 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:08:57.503 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:09:00.959 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:09:00.966 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:09:11.028 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:09:11.032 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:09:11.243 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:09:11.251 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:09:13.328 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:09:13.526 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:09:13.895 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:09:14.434 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 01:09:16.726 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 01:22:09.932 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:22:09.946 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:22:10.131 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:22:13.748 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:22:13.749 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:22:13.759 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:22:15.867 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:22:15.873 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:22:15.911 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:22:16.272 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 01:22:21.722 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:22:21.730 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:22:27.581 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:22:28.031 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:22:35.050 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:22:35.412 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:22:38.901 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:22:38.908 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:22:48.454 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:22:48.459 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:22:48.565 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:22:48.568 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:22:50.743 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:22:50.926 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:22:51.388 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:22:51.869 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 01:22:54.180 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 01:30:35.079 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:30:35.109 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:30:35.261 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:30:38.669 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:30:38.670 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:30:38.678 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:30:41.310 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:30:41.314 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:30:41.336 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:30:41.689 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 01:30:47.068 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:30:47.076 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:30:52.725 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:30:53.175 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:31:00.152 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:31:00.513 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:31:03.968 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:31:03.975 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:31:13.515 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:31:13.523 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:31:13.642 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:31:13.645 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:31:15.776 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:31:15.973 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:31:16.335 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:31:16.873 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 01:31:19.441 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 01:37:54.610 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:37:54.624 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:37:54.846 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:37:58.553 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:37:58.553 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:37:58.561 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:38:01.214 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:38:01.220 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:38:01.252 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:38:01.594 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 01:38:07.069 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:38:07.084 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:38:12.871 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:38:13.335 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:38:20.507 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:38:20.879 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:38:24.490 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:38:24.494 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:38:34.327 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:38:34.340 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:38:34.532 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:38:34.537 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:38:37.789 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:38:38.002 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:38:38.384 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:38:38.954 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 01:38:41.264 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
+2026-05-15 01:47:26.747 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser started for test: SauceDemoE2ETest
+2026-05-15 01:47:26.762 [main] INFO  com.example.tests.SauceDemoE2ETest - SauceDemoSteps initialized for test: SauceDemoE2ETest
+2026-05-15 01:47:26.973 [main] INFO  com.example.steps.SauceDemoSteps - Launching SauceDemo application at URL: https://www.saucedemo.com/
+2026-05-15 01:47:30.494 [main] INFO  com.example.steps.SauceDemoSteps - Page title: Swag Labs
+2026-05-15 01:47:30.495 [main] INFO  com.example.steps.SauceDemoSteps - Current URL: https://www.saucedemo.com/
+2026-05-15 01:47:30.504 [main] INFO  com.example.steps.SauceDemoSteps - Performing login with username: standard_user
+2026-05-15 01:47:33.237 [main] INFO  com.example.steps.SauceDemoSteps - Login successful for username: standard_user
+2026-05-15 01:47:33.244 [main] INFO  com.example.steps.SauceDemoSteps - Verifying dashboard is displayed
+2026-05-15 01:47:33.279 [main] INFO  com.example.steps.SauceDemoSteps - Dashboard verified successfully
+2026-05-15 01:47:33.636 [main] INFO  com.example.steps.SauceDemoSteps - Sorting products by price: Low to High
+2026-05-15 01:47:39.152 [main] INFO  com.example.steps.SauceDemoSteps - Products sorted successfully
+2026-05-15 01:47:39.164 [main] INFO  com.example.steps.SauceDemoSteps - Adding all items to cart
+2026-05-15 01:47:44.861 [main] INFO  com.example.steps.SauceDemoSteps - All items added to cart successfully
+2026-05-15 01:47:45.301 [main] INFO  com.example.steps.SauceDemoSteps - Navigating to cart and removing one item
+2026-05-15 01:47:52.394 [main] INFO  com.example.steps.SauceDemoSteps - Navigated to cart and removed one item successfully
+2026-05-15 01:47:52.765 [main] INFO  com.example.steps.SauceDemoSteps - Proceeding to checkout
+2026-05-15 01:47:56.222 [main] INFO  com.example.steps.SauceDemoSteps - Proceeded to checkout successfully
+2026-05-15 01:47:56.227 [main] INFO  com.example.steps.SauceDemoSteps - Filling checkout information - FirstName: John, LastName: Doe, ZipCode: 12345
+2026-05-15 01:48:05.812 [main] INFO  com.example.steps.SauceDemoSteps - Checkout information filled successfully
+2026-05-15 01:48:05.821 [main] INFO  com.example.steps.SauceDemoSteps - Verifying checkout overview
+2026-05-15 01:48:06.018 [main] INFO  com.example.steps.SauceDemoSteps - Checkout overview verified successfully
+2026-05-15 01:48:06.022 [main] INFO  com.example.steps.SauceDemoSteps - Finishing checkout
+2026-05-15 01:48:08.132 [main] INFO  com.example.steps.SauceDemoSteps - Checkout finished successfully
+2026-05-15 01:48:08.326 [main] INFO  com.example.steps.SauceDemoSteps - Verifying order completion
+2026-05-15 01:48:08.703 [main] INFO  com.example.steps.SauceDemoSteps - Order complete. Returning to dashboard
+2026-05-15 01:48:09.259 [main] INFO  com.example.steps.SauceDemoSteps - Successfully returned to dashboard
+2026-05-15 01:48:11.829 [main] INFO  com.example.tests.SauceDemoE2ETest - Browser stopped for test: SauceDemoE2ETest
